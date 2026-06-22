@@ -14,7 +14,7 @@ I like building the layer between raw model capability and real operator trust: 
 
 | Lane | What I build | Representative work |
 | --- | --- | --- |
-| Agent workbenches | Desktop and local control surfaces for coding agents, sessions, permissions, health, transcripts, and headless runs. | [CommandCode-UI](https://github.com/Vel-Labs/CommandCode-UI), [AOL](https://github.com/Vel-Labs/AOL) |
+| Agent workbenches | Desktop and local control surfaces for coding agents, sessions, permissions, health, transcripts, and headless runs. | [VelDesk](https://github.com/Vel-Labs/VelDesk), [AOL](https://github.com/Vel-Labs/AOL) |
 | Agent orchestration | Filesystem-backed memory, profiles, routing, skills, hooks, provider boundaries, and workflow contracts. | [AOL](https://github.com/Vel-Labs/AOL) |
 | Local-first ML | Private-context prototypes where raw data stays local, events are bounded, and humans remain in the review path. | [CareSight](https://github.com/Vel-Labs/CareSight), [yolo26-mlx-swift](https://github.com/Vel-Labs/yolo26-mlx-swift) |
 | Synthetic systems | Durable simulated citizens, memory, economy, media, governance, deterministic events, and inspectable consequences. | [civulacrum](https://github.com/Vel-Labs/civulacrum) |
@@ -26,7 +26,7 @@ I like building the layer between raw model capability and real operator trust: 
 
 | If you care about... | Open this |
 | --- | --- |
-| A usable coding-agent desktop surface | [CommandCode-UI](https://github.com/Vel-Labs/CommandCode-UI) |
+| A usable coding-agent desktop surface | [VelDesk](https://github.com/Vel-Labs/VelDesk) |
 | How I think about agent orchestration | [AOL](https://github.com/Vel-Labs/AOL) |
 | A deep simulation system | [civulacrum](https://github.com/Vel-Labs/civulacrum) |
 | Local model privacy and care workflows | [CareSight](https://github.com/Vel-Labs/CareSight) |
@@ -54,7 +54,7 @@ That does not mean every project is finished or production-ready. It means the r
 <details>
 <summary>Selected build notes</summary>
 
-**CommandCode-UI** is a desktop workbench for a terminal-first coding agent. It keeps the CLI as the execution engine and adds project selection, session state, visible permission modes, PTY health, headless runs, transcripts, runtime diagnostics, and desktop-grade operator flow.
+**VelDesk** is a desktop workbench for a terminal-first coding agent. It keeps the CLI as the execution engine and adds project selection, session state, visible permission modes, PTY health, headless runs, transcripts, runtime diagnostics, and desktop-grade operator flow.
 
 **AOL** is a local-first agent orchestration lab. It explores MCP, ACP, hooks, plugins, subagents, profile-based routing, shared filesystem memory, chat artifacts, model workflow contracts, and controller patterns without pretending hidden conversation state is durable truth.
 
