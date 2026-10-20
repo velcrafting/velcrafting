@@ -14,10 +14,8 @@ I like building the layer between raw model capability and real operator trust: 
 
 | Lane | What I build | Representative work |
 | --- | --- | --- |
-| Agent workbenches | Desktop and local control surfaces for coding agents, sessions, permissions, health, transcripts, and headless runs. | [VelDesk](https://github.com/Vel-Labs/VelDesk), [AOL](https://github.com/Vel-Labs/AOL) |
-| Agent orchestration | Filesystem-backed memory, profiles, routing, skills, hooks, provider boundaries, and workflow contracts. | [AOL](https://github.com/Vel-Labs/AOL) |
+| Agent workbenches | Desktop and local control surfaces for coding agents, sessions, permissions, health, transcripts, and headless runs. | [VelDesk](https://github.com/Vel-Labs/VelDesk) |
 | Local-first ML | Private-context prototypes where raw data stays local, events are bounded, and humans remain in the review path. | [CareSight](https://github.com/Vel-Labs/CareSight), [yolo26-mlx-swift](https://github.com/Vel-Labs/yolo26-mlx-swift) |
-| Synthetic systems | Durable simulated citizens, memory, economy, media, governance, deterministic events, and inspectable consequences. | [civulacrum](https://github.com/Vel-Labs/civulacrum) |
 | Capability tooling | MCP-style "senses" for models with separate permission surfaces, lazy workers, audit artifacts, and privacy gateway design. | [vel-mcp](https://github.com/Vel-Labs/vel-mcp) |
 | Agent authority | Scoped, signable, auditable action paths for autonomous agents and human-supervised execution. | [ClearIntent](https://github.com/Vel-Labs/ClearIntent) |
 | Reliability doctrine | Methods and scaffolds for reducing hidden trust in AI-assisted repos and workflows. | [thc-methodology](https://github.com/Vel-Labs/thc-methodology), [project-scaffold](https://github.com/Vel-Labs/project-scaffold) |
@@ -27,8 +25,6 @@ I like building the layer between raw model capability and real operator trust: 
 | If you care about... | Open this |
 | --- | --- |
 | A usable coding-agent desktop surface | [VelDesk](https://github.com/Vel-Labs/VelDesk) |
-| How I think about agent orchestration | [AOL](https://github.com/Vel-Labs/AOL) |
-| A deep simulation system | [civulacrum](https://github.com/Vel-Labs/civulacrum) |
 | Local model privacy and care workflows | [CareSight](https://github.com/Vel-Labs/CareSight) |
 | MCP and model tool boundaries | [vel-mcp](https://github.com/Vel-Labs/vel-mcp) |
 | Agent action authorization | [ClearIntent](https://github.com/Vel-Labs/ClearIntent) |
@@ -56,7 +52,7 @@ That does not mean every project is finished or production-ready. It means the r
 
 **VelDesk** is a desktop workbench for a terminal-first coding agent. It keeps the CLI as the execution engine and adds project selection, session state, visible permission modes, PTY health, headless runs, transcripts, runtime diagnostics, and desktop-grade operator flow.
 
-**AOL** is a local-first agent orchestration lab. It explores MCP, ACP, hooks, plugins, subagents, profile-based routing, shared filesystem memory, chat artifacts, model workflow contracts, and controller patterns without pretending hidden conversation state is durable truth.
+My private agent-orchestration workbench explores MCP, ACP, hooks, plugins, subagents, profile-based routing, shared filesystem memory, chat artifacts, model workflow contracts, and controller patterns without pretending hidden conversation state is durable truth.
 
 **Civulacrum** is a local-first synthetic society lab. It simulates bounded towns with durable citizens, memory, needs, jobs, households, relationships, media exposure, economy pressure, public events, and long-horizon consequences.
 
