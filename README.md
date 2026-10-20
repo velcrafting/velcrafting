@@ -1,86 +1,49 @@
 <p align="center">
-  <img src="assets/velcrafting-readme-loop.svg" alt="Animated loop showing ideas moving through local code, an agent workbench, proof receipts, human review, and public Vel-Labs projects." width="100%">
+  <img src="assets/velcrafting-readme-loop.svg" alt="Ideas moving from research into tools, working prototypes, and lessons worth sharing." width="100%">
 </p>
 
 # Steven / velcrafting
 
-I build local-first AI systems, agent tooling, governance scaffolds, and product prototypes where model behavior, human review, receipts, and source-of-truth boundaries stay inspectable.
+I build across AI, software, and the practical work of turning an idea into something people can use.
 
-Most of my public work lives through [Vel-Labs](https://github.com/Vel-Labs). The recurring pattern is simple: if an AI system can affect files, money, identity, memory, care, reputation, or decisions, the system should make its authority, evidence, and remaining risk visible.
+What interests me is how the pieces fit together. A model can be capable, a demo can be impressive, and the experience can still be difficult to use. I spend a lot of my time in that gap: researching an approach, building it, testing where it falls short, and making the next version more useful.
 
-I like building the layer between raw model capability and real operator trust: workbenches, contracts, local runtimes, proof trails, evaluation loops, review gates, and interfaces that show what is actually happening.
+[Vel-Labs](https://github.com/Vel-Labs) is where I share that work. The public projects include a desktop interface for coding agents, local AI experiments, tools that connect models to software, and reusable structure for building with agents. They explore different problems, but the aim is consistent: give people more capability and a clearer understanding of what they're working with.
 
 ## Current Focus
 
 | Lane | What I build | Representative work |
 | --- | --- | --- |
-| Agent workbenches | Desktop and local control surfaces for coding agents, sessions, permissions, health, transcripts, and headless runs. | [VelDesk](https://github.com/Vel-Labs/VelDesk) |
-| Local-first ML | Private-context prototypes where raw data stays local, events are bounded, and humans remain in the review path. | [CareSight](https://github.com/Vel-Labs/CareSight), [yolo26-mlx-swift](https://github.com/Vel-Labs/yolo26-mlx-swift) |
-| Capability tooling | MCP-style "senses" for models with separate permission surfaces, lazy workers, audit artifacts, and privacy gateway design. | [vel-mcp](https://github.com/Vel-Labs/vel-mcp) |
-| Agent authority | Scoped, signable, auditable action paths for autonomous agents and human-supervised execution. | [ClearIntent](https://github.com/Vel-Labs/ClearIntent) |
-| Reliability doctrine | Methods and scaffolds for reducing hidden trust in AI-assisted repos and workflows. | [thc-methodology](https://github.com/Vel-Labs/thc-methodology), [project-scaffold](https://github.com/Vel-Labs/project-scaffold) |
+| Agent workbenches | Interfaces that make coding-agent sessions, permissions, and runtime state easier to follow. | [VelDesk](https://github.com/Vel-Labs/VelDesk) |
+| Local-first ML | Experiments that bring AI closer to the person using it, including care workflows and vision on Apple hardware. | [CareSight](https://github.com/Vel-Labs/CareSight), [yolo26-mlx-swift](https://github.com/Vel-Labs/yolo26-mlx-swift) |
+| Capability tooling | Tools that connect models to capabilities such as vision and speech, with separate permissions. | [vel-mcp](https://github.com/Vel-Labs/vel-mcp) |
+| Agent authority | Ways to make an agent's proposed actions understandable and reviewable before execution. | [ClearIntent](https://github.com/Vel-Labs/ClearIntent) |
+| Reliability doctrine | Reusable methods and project structure for making AI-assisted work easier to inspect and maintain. | [thc-methodology](https://github.com/Vel-Labs/thc-methodology), [project-scaffold](https://github.com/Vel-Labs/project-scaffold) |
 
 ## Start Here
 
-| If you care about... | Open this |
+| If you're interested in... | Start with |
 | --- | --- |
-| A usable coding-agent desktop surface | [VelDesk](https://github.com/Vel-Labs/VelDesk) |
-| Local model privacy and care workflows | [CareSight](https://github.com/Vel-Labs/CareSight) |
-| MCP and model tool boundaries | [vel-mcp](https://github.com/Vel-Labs/vel-mcp) |
-| Agent action authorization | [ClearIntent](https://github.com/Vel-Labs/ClearIntent) |
-| My engineering taste in one methodology | [thc-methodology](https://github.com/Vel-Labs/thc-methodology) |
+| Making a terminal-first coding agent easier to work with | [VelDesk](https://github.com/Vel-Labs/VelDesk) |
+| Exploring AI for sensitive home-care observations | [CareSight](https://github.com/Vel-Labs/CareSight) |
+| Giving models useful tools through MCP | [vel-mcp](https://github.com/Vel-Labs/vel-mcp) |
+| Understanding how an agent gets permission to act | [ClearIntent](https://github.com/Vel-Labs/ClearIntent) |
+| Reviewing what a project actually demonstrates | [thc-methodology](https://github.com/Vel-Labs/thc-methodology) |
 
-<details>
-<summary>Engineering posture</summary>
+## How the work connects
 
-I prefer systems that make their claims inspectable:
+The interface work helps someone understand what an agent is doing. The tooling gives that agent useful capabilities. The review methods help explain what worked, what failed, and what needs another pass.
 
-- file-backed receipts over hidden state;
-- local-first defaults before cloud dependency;
-- explicit human review gates for sensitive actions;
-- deterministic tests and proof trails before demos;
-- clear repo boundaries for agent-assisted work;
-- model cognition separated from canonical system truth;
-- documentation that states what is proven, what is simulated, and what is still risky.
+I'm also exploring how memory, coordination, and simulation change what AI systems can do. The public projects here are selected parts of that broader research.
 
-That does not mean every project is finished or production-ready. It means the repo should make its current truth legible.
+## How I work
 
-</details>
+I move between research, product thinking, implementation, and communication. I use AI throughout that process, and I care about understanding the result well enough to explain it to someone else.
 
-<details>
-<summary>Selected build notes</summary>
-
-**VelDesk** is a desktop workbench for a terminal-first coding agent. It keeps the CLI as the execution engine and adds project selection, session state, visible permission modes, PTY health, headless runs, transcripts, runtime diagnostics, and desktop-grade operator flow.
-
-My private agent-orchestration workbench explores MCP, ACP, hooks, plugins, subagents, profile-based routing, shared filesystem memory, chat artifacts, model workflow contracts, and controller patterns without pretending hidden conversation state is durable truth.
-
-**Civulacrum** is a local-first synthetic society lab. It simulates bounded towns with durable citizens, memory, needs, jobs, households, relationships, media exposure, economy pressure, public events, and long-horizon consequences.
-
-**CareSight** is a local-first caregiver awareness prototype. It keeps local perception, SQLite memory, human confirmation, draft handoffs, and safety boundaries visible instead of turning sensitive home context into a cloud-first black box.
-
-**ClearIntent** is an authority layer for autonomous AI agents. It turns proposed agent actions into scoped, verifiable, signable intents with policy, identity, audit, and execution evidence.
-
-**THC Methodology** is my shorthand for Truth, Hardening, and Clarity: surface the truth, harden it against reality, then make it clear enough that someone else can inspect it.
-
-</details>
-
-<details>
-<summary>Toolbox</summary>
-
-I move between product architecture, local runtimes, frontend surfaces, CLI tooling, TypeScript, Python, Swift, Rust, MLX experiments, MCP design, agent workflow contracts, repo governance, testing, and documentation systems.
-
-The through-line is not a single framework. The through-line is building useful systems that can explain themselves.
-
-</details>
+Progress includes a working feature, a failed test that changes the approach, or a discovery that makes the next decision clearer. I want the project record to make those lessons easier to find. Each repository carries its own setup, evidence, and limits; a place in this index doesn't mean a project is finished or ready for production.
 
 ## Elsewhere
 
-- Portfolio: [velcrafting.com](https://www.velcrafting.com)
-- Organization: [Vel-Labs](https://github.com/Vel-Labs)
-- X: [@Velcrafting](https://x.com/Velcrafting)
-
-## Profile Bio
-
-```text
-Building inspectable AI systems, agent tooling, local-first ML apps, and governance scaffolds at Vel-Labs.
-```
+- Portfolio and writing: [velcrafting.com](https://www.velcrafting.com)
+- Public projects: [Vel-Labs](https://github.com/Vel-Labs)
+- Notes and updates: [@Velcrafting](https://x.com/Velcrafting)
